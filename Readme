@@ -1,0 +1,57 @@
+University ERP System
+A robust, enterprise-grade application designed to streamline academic administration through a secure, role-based management system. This project is built using a 3-tier architecture, featuring a modernized Spring Boot REST API for comprehensive campus management.
+
+Key Features
+Security and Authentication
+Dual-Database Isolation: Separates sensitive authentication data (credentials, logs) from operational academic records to prevent unauthorized data access.
+
+BCrypt Password Hashing: Implements salted BCrypt hashing to ensure passwords are never stored in plain text.
+
+JWT Integration: Utilizes JSON Web Tokens (JWT) to secure REST API endpoints and manage user sessions.
+
+Role-Based Access Control (RBAC): Enforces distinct permissions and access levels for Administrators, Instructors, and Students.
+
+Administrator Module
+Full Lifecycle Management: Synchronized creation of user credentials in the Auth database and academic profiles in the ERP database.
+
+System Maintenance: Global Maintenance Mode toggle that prevents write operations across the system during updates.
+
+REST API Management: Modernized controllers for administrative tasks, including maintenance mode status and user auditing.
+
+Instructor Module
+Automated Grading Logic: Calculates final grades based on custom-weighted components like quizzes, midterms, and final exams.
+
+Class Analytics: Provides immediate statistics on class performance, including averages and score extremes.
+
+Bulk Data Entry: Supports CSV imports for efficient grade management in large sections.
+
+Student Module
+Real-time Enrollment: Registration system that validates class capacity and prevents duplicate enrollments.
+
+Academic Tracking: Provides personalized timetables and comprehensive grade reports.
+
+Transcript Export: Allows students to generate and download official academic transcripts in CSV format.
+
+Technical Architecture
+The system utilizes a 3-Tier Architecture to ensure a clean separation of concerns:
+
+Presentation Layer: Modernized REST API documented with Swagger (OpenAPI) for seamless frontend integration and testing.
+
+Service Layer: Handles the core "brain" of the application, including business logic, security enforcement, and grading computations.
+
+Data Layer: Leverages MySQL for persistent storage with Flyway for automated database migrations.
+
+Tech Stack
+Language: Java 17
+
+Framework: Spring Boot 3.2.0
+
+Database: MySQL with Spring Data JPA
+
+Security: Spring Security, BCrypt, and JWT
+
+API Documentation: Swagger/OpenAPI 3 (springdoc-openapi)
+
+Migration Tool: Flyway (Core & MySQL)
+
+Utilities: Lombok and MapStruct for clean, maintainable code
